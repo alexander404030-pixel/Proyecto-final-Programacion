@@ -51,8 +51,3 @@ Error: hay campos inválidos.
 Warning: devolver sin un préstamo registrado o entregar con retraso.
 Question (`Sí/No`): confirmar la devolución y salir.
 Information:** días de retraso y mora a pagar.
-
-## Capturas
-* *[Insertar captura del formulario al registrar el préstamo y mostrar la fecha límite]*
-* *[Insertar captura de validación con `ErrorProvider` o `MessageBox`]*
-* *[Insertar captura del caso de prueba devuelto el `08/12/2026` con `4` días de retraso y mora de `RD$100.00`]*
